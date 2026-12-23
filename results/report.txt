@@ -1,0 +1,10 @@
+                  precision    recall  f1-score   support
+
+   Kitchen Waste     0.8632    0.8417    0.8523       120
+   Other rubbish     0.7293    0.8083    0.7668       120
+Recyclable waste     0.6231    0.6750    0.6480       120
+     Toxic waste     0.9100    0.7583    0.8273       120
+
+        accuracy                         0.7708       480
+       macro avg     0.7814    0.7708    0.7736       480
+    weighted avg     0.7814    0.7708    0.7736       480
